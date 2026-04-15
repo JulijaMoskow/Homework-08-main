@@ -1,7 +1,7 @@
-export const validOrder = {
-status: 'OPEN',
-courierId: 1,
-customerName: 'Test User',
-customerPhone: '123456789',
-comment: 'test order'
-};
+export interface OrderDto {
+status: 'OPEN' | 'CLOSED';
+courierId: number;
+customerName: string;
+customerPhone: string;
+comment?: string;
+}

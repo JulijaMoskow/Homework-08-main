@@ -1,4 +1,4 @@
-import { validOrder } from '../src/dto/order.dto';
+import { validOrder } from '../src/dto/valid-order';
 import { API_KEY, BASE_URL } from '../src/config';
 import { StatusCodes } from 'http-status-codes';
 const ORDERS_URL = `${BASE_URL}/test-orders`;
